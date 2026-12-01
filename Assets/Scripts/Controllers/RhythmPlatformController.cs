@@ -53,6 +53,7 @@ public class RhythmPlatformController : MonoBehaviour
     private bool platformsBActive;
     // Read the actual platform state, not a second threshold calculation.
     public bool ProjectileMovementAllowed => isActiveAndEnabled && platformsAActive && !platformsBActive;
+    public bool ProjectileMovementAllowedB => isActiveAndEnabled && platformsBActive && !platformsAActive;
     private bool platformsCActive;
 
     // =====================================================

@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a90d17424eab42a5a547000000000000, type: 3}
+  m_Name: Projectile Audio
+  m_EditorClassIdentifier: 
+  output: {fileID: -5829051907717960743, guid: cd64ab74096218f46a5354ab75db5968, type: 2}
+  step:
+    clips:
+    - {fileID: 8300000, guid: 380b9651bb510644d89bf202aec17207, type: 3}
+    - {fileID: 8300000, guid: 300809306b11273498a1aeebdbd2fd35, type: 3}
+    - {fileID: 8300000, guid: 1c729e042800ff340b992ecdc7c422bc, type: 3}
+    - {fileID: 8300000, guid: faab6bbd3c13fef4f91e9c8d7c385609, type: 3}
+    - {fileID: 8300000, guid: 377622a85bdf8cf41be1627e6ec5d865, type: 3}
+    - {fileID: 8300000, guid: 7f8459fdbfa678b4a9558c52b485308e, type: 3}
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 0.687
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  alert:
+    clips:
+    - {fileID: 8300000, guid: bcf7fe7d2b21a3b4eb671fa34d4ba314, type: 3}
+    - {fileID: 8300000, guid: 8f94c18d808454043b454dcafca55dd3, type: 3}
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 1.5
+  hurt:
+    clips:
+    - {fileID: 8300000, guid: 96c1a120991256b4ea64dc3537caa5d6, type: 3}
+    - {fileID: 8300000, guid: 59f38c587ec865d46aa2ad76181f538e, type: 3}
+    - {fileID: 8300000, guid: 13aaa54facf833e44a75e9169a02ef37, type: 3}
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 1
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  death:
+    clips:
+    - {fileID: 8300000, guid: a9cc290ab16ca7e49ad6a8e54fd6320a, type: 3}
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 1
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  shot:
+    clips:
+    - {fileID: 8300000, guid: e4d0827648bf17941bd5f8c47b3f85cc, type: 3}
+    - {fileID: 8300000, guid: 5ed6b0d91db8d494bb05284a5ad29377, type: 3}
+    - {fileID: 8300000, guid: 2e245e13b471f8040837027184bf17ad, type: 3}
+    - {fileID: 8300000, guid: 2af73e2215a5bae418ea9bccd7c4021a, type: 3}
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 1
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  jump:
+    clips: []
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 1
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  land:
+    clips: []
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  charge:
+    clips: []
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 1
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  prepare:
+    clips: []
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 0.982
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  guitarDash:
+    clips: []
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  bomboDash:
+    clips: []
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  airJump:
+    clips: []
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06

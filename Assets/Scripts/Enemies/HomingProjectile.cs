@@ -8,6 +8,7 @@ public class HomingProjectile : MonoBehaviour
     private ProjectilePool pool;
     private Rigidbody2D body;
     private TrailRenderer trail;
+    private SpriteRenderer spriteRenderer;
     private Transform target, owner;
     private MLHealth targetHealth;
     private Collider2D targetCollider;
@@ -15,7 +16,8 @@ public class HomingProjectile : MonoBehaviour
     private float remaining, speed, turnSpeed, damage, radius;
     private LayerMask obstacles;
     private RhythmPlatformController movementRhythm;
-    private bool CanMove => movementRhythm != null && movementRhythm.ProjectileMovementAllowed;
+    private bool moveOnB;
+    private bool CanMove => movementRhythm != null && (moveOnB ? movementRhythm.ProjectileMovementAllowedB : movementRhythm.ProjectileMovementAllowed);
     private readonly List<Collider2D> overlaps = new List<Collider2D>(16);
     private readonly List<RaycastHit2D> hits = new List<RaycastHit2D>(16);
 
@@ -32,6 +34,7 @@ public class HomingProjectile : MonoBehaviour
         GameObject visual = new GameObject("Sprite");
         visual.transform.SetParent(transform, false);
         SpriteRenderer renderer = visual.AddComponent<SpriteRenderer>();
+        spriteRenderer = renderer;
         renderer.sprite = sprite; renderer.color = color;
         renderer.sortingLayerName = "Character"; renderer.sortingOrder = 20;
         if (material != null) renderer.sharedMaterial = material;
@@ -45,8 +48,15 @@ public class HomingProjectile : MonoBehaviour
         trail.autodestruct = false; trail.emitting = false;
     }
     public void Reserve() { InUse = true; }
-    public void Launch(Vector2 position, Transform player, Transform shooter, float life, float velocity, float turning, float hitDamage, LayerMask layers, RhythmPlatformController rhythmController = null)
+    public void SetColor(Color color)
     {
+        spriteRenderer.color = color;
+        trail.startColor = color;
+        trail.endColor = new Color(color.r, color.g, color.b, 0f);
+    }
+    public void Launch(Vector2 position, Transform player, Transform shooter, float life, float velocity, float turning, float hitDamage, LayerMask layers, RhythmPlatformController rhythmController = null, bool movementOnB = false)
+    {
+        moveOnB = movementOnB;
         movementRhythm = rhythmController != null ? rhythmController : RhythmPlatformController.Instance;
         target = player; owner = shooter;
         targetHealth = target.GetComponent<MLHealth>();

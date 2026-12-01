@@ -1,0 +1,17 @@
+<Project>
+  <Import Project="..\PlayerProjectiles\Validation.targets" />
+  <ItemGroup>
+    <Compile Remove="$(MSBuildProjectDirectory)\Assets\Scripts\Enemies\MLEnemyVision.cs;Assets\Scripts\Enemies\MLEnemyVision.cs" />
+    <Compile Include="$(MSBuildProjectDirectory)\Assets\Scripts\Enemies\MLEnemyVision.cs" />
+    <Compile Remove="$(MSBuildProjectDirectory)\Assets\Scripts\Enemies\MLEnemyMovement.cs;Assets\Scripts\Enemies\MLEnemyMovement.cs" />
+    <Compile Include="$(MSBuildProjectDirectory)\Assets\Scripts\Enemies\MLEnemyMovement.cs" />
+    <Compile Remove="$(MSBuildProjectDirectory)\Assets\Scripts\Enemies\MLEnemyAI.cs;Assets\Scripts\Enemies\MLEnemyAI.cs" />
+    <Compile Include="$(MSBuildProjectDirectory)\Assets\Scripts\Enemies\MLEnemyAI.cs" />
+    <Compile Remove="$(MSBuildProjectDirectory)\Assets\Scripts\Enemies\MLContactDamage.cs;Assets\Scripts\Enemies\MLContactDamage.cs" />
+    <Compile Include="$(MSBuildProjectDirectory)\Assets\Scripts\Enemies\MLContactDamage.cs" />
+    <Compile Remove="$(MSBuildProjectDirectory)\Assets\Scripts\Enemies\MLRhythmProjectileAttack.cs;Assets\Scripts\Enemies\MLRhythmProjectileAttack.cs" />
+    <Compile Include="$(MSBuildProjectDirectory)\Assets\Scripts\Enemies\MLRhythmProjectileAttack.cs" />
+    <Compile Remove="$(MSBuildProjectDirectory)\Assets\Scripts\Enemies\MLEnemyDeath.cs;Assets\Scripts\Enemies\MLEnemyDeath.cs" />
+    <Compile Include="$(MSBuildProjectDirectory)\Assets\Scripts\Enemies\MLEnemyDeath.cs" />
+  </ItemGroup>
+</Project>

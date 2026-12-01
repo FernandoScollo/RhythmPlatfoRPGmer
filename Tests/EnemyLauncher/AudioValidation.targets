@@ -1,0 +1,15 @@
+<Project>
+  <Import Project="MeleeValidation.targets" />
+  <ItemGroup>
+    <Compile Remove="$(MSBuildProjectDirectory)\Assets\Scripts\Audio\MLActorAudioProfile.cs;Assets\Scripts\Audio\MLActorAudioProfile.cs" />
+    <Compile Include="$(MSBuildProjectDirectory)\Assets\Scripts\Audio\MLActorAudioProfile.cs" />
+    <Compile Remove="$(MSBuildProjectDirectory)\Assets\Scripts\Audio\MLAudioPool.cs;Assets\Scripts\Audio\MLAudioPool.cs" />
+    <Compile Include="$(MSBuildProjectDirectory)\Assets\Scripts\Audio\MLAudioPool.cs" />
+    <Compile Remove="$(MSBuildProjectDirectory)\Assets\Scripts\Audio\MLCharacterSFX.cs;Assets\Scripts\Audio\MLCharacterSFX.cs" />
+    <Compile Include="$(MSBuildProjectDirectory)\Assets\Scripts\Audio\MLCharacterSFX.cs" />
+    <Compile Remove="$(MSBuildProjectDirectory)\Assets\Scripts\Audio\MLEnemyAnimationEvents.cs;Assets\Scripts\Audio\MLEnemyAnimationEvents.cs" />
+    <Compile Include="$(MSBuildProjectDirectory)\Assets\Scripts\Audio\MLEnemyAnimationEvents.cs" />
+    <Compile Remove="$(MSBuildProjectDirectory)\Assets\Scripts\Audio\MLSceneAudio.cs;Assets\Scripts\Audio\MLSceneAudio.cs" />
+    <Compile Include="$(MSBuildProjectDirectory)\Assets\Scripts\Audio\MLSceneAudio.cs" />
+  </ItemGroup>
+</Project>

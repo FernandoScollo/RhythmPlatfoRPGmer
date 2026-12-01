@@ -37,6 +37,7 @@ public class BossChaseAI : MonoBehaviour
     public UnityEvent OnStompStarted = new UnityEvent();
     public UnityEvent OnStompLanded = new UnityEvent();
     public UnityEvent OnRecovery = new UnityEvent();
+    public UnityEvent OnChaseStarted = new UnityEvent();
 
     private Rigidbody2D body;
     private BoxCollider2D shape;
@@ -70,6 +71,7 @@ public class BossChaseAI : MonoBehaviour
         attackReadyAt = Time.time + attackCooldown;
         jumpReadyAt = Time.time;
         currentState = target != null ? ChaseState.Chase : ChaseState.Inactive;
+        if (currentState == ChaseState.Chase) OnChaseStarted.Invoke();
     }
 
     private void OnDisable()

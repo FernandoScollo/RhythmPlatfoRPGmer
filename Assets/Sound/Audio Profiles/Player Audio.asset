@@ -1,0 +1,151 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a90d17424eab42a5a547000000000000, type: 3}
+  m_Name: Player Audio
+  m_EditorClassIdentifier: 
+  output: {fileID: -2494964807936200389, guid: cd64ab74096218f46a5354ab75db5968, type: 2}
+  step:
+    clips: []
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 0.45
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  alert:
+    clips: []
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 1.5
+  hurt:
+    clips:
+    - {fileID: 8300000, guid: 9b38fa96dc6be6444b70e0f26220fcf3, type: 3}
+    - {fileID: 8300000, guid: ea359c950b9e5e748943fb9b514c337a, type: 3}
+    - {fileID: 8300000, guid: 6f614fb65f8d3ac4d9edf89de503d05e, type: 3}
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  death:
+    clips:
+    - {fileID: 8300000, guid: fba6b7aff5b5eb642a9f8c25b4f8e305, type: 3}
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  shot:
+    clips: []
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  jump:
+    clips:
+    - {fileID: 8300000, guid: fe172a0579be43d4abbc50cbb20e1987, type: 3}
+    - {fileID: 8300000, guid: 8e3b0a884a4cfe94188d4454a142ad42, type: 3}
+    - {fileID: 8300000, guid: 1b6b26ec6f360184e944fdaa2390b5b6, type: 3}
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 0.404
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  land:
+    clips:
+    - {fileID: 8300000, guid: 76a46652a1cf7c140a3de83cc683b988, type: 3}
+    - {fileID: 8300000, guid: 56c65dc33c509fe4da7425218fffcace, type: 3}
+    - {fileID: 8300000, guid: b20f37d22e1f05e409b5e00c41f0de5d, type: 3}
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 0.265
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  charge:
+    clips: []
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  prepare:
+    clips: []
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 0
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  guitarDash:
+    clips: []
+    notesE:
+    - {fileID: 8300000, guid: 14dbf18e80d69f3468d9471a608624ff, type: 3}
+    - {fileID: 8300000, guid: f48ce8626428c694eb705c5dd0cc9ae1, type: 3}
+    - {fileID: 8300000, guid: 020233589228ccb44adcc194f49c852e, type: 3}
+    notesB:
+    - {fileID: 8300000, guid: ac8ed199f922d0f449b08873a06574c7, type: 3}
+    - {fileID: 8300000, guid: 5d6f7b131e0144f49a268a8941900ccd, type: 3}
+    - {fileID: 8300000, guid: 9c96816ac953e2c4583508653f5f8056, type: 3}
+    notesA:
+    - {fileID: 8300000, guid: f68ea54cff447ae478d547b1204f2ccf, type: 3}
+    - {fileID: 8300000, guid: 955479dfa5ba2e24ab200f973d54dcee, type: 3}
+    - {fileID: 8300000, guid: cb8241ca73053fd44b72e18bc8de83f2, type: 3}
+    tonal: 1
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  bomboDash:
+    clips:
+    - {fileID: 8300000, guid: 002dea0cd6470a940bdd612f830ba9e4, type: 3}
+    - {fileID: 8300000, guid: e1a8ed9fff78e1449a0dd3f93cba0c01, type: 3}
+    - {fileID: 8300000, guid: 593aa18afa50bd64183b84620c1da8be, type: 3}
+    - {fileID: 8300000, guid: fd7a2b3fa85f2eb46b80c72564fdd7a1, type: 3}
+    - {fileID: 8300000, guid: b28544d00e7a5eb4d9323ebbe7fff30f, type: 3}
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 1
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06
+  airJump:
+    clips:
+    - {fileID: 8300000, guid: 6a500397c6428bd41bf8aa06ba15a3a4, type: 3}
+    - {fileID: 8300000, guid: ffc07862efa5f694a817502821a30288, type: 3}
+    - {fileID: 8300000, guid: 8fb1ab67f22720d44a178b716c0ad765, type: 3}
+    - {fileID: 8300000, guid: 0b41fee01f1222f4b8a3a08f4b7cd40f, type: 3}
+    notesE: []
+    notesB: []
+    notesA: []
+    tonal: 1
+    volume: 0.7
+    pitch: {x: 0.95, y: 1.05}
+    minimumInterval: 0.06

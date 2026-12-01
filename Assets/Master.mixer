@@ -1,5 +1,24 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!243 &-9086038559508530402
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Skills
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 3f05ac82f5fe9764b97474269f614dd6
+  m_Children: []
+  m_Volume: 15a20f73754d9af4a8e2e238cf5bdb2d
+  m_Pitch: 203ec30e6358ee649bd412ae92c4d32c
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: 9163434794408039256}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
 --- !u!244 &-8472346063632519973
 AudioMixerEffectController:
   m_ObjectHideFlags: 3
@@ -73,6 +92,7 @@ AudioMixerGroupController:
   m_Children:
   - {fileID: -4014910336942875804}
   - {fileID: -2494964807936200389}
+  - {fileID: -9086038559508530402}
   m_Volume: f03e89cc39e8bd84ab5369d61b1dccf0
   m_Pitch: 817a845b136493947bbeb0dd3463b7f1
   m_Send: 00000000000000000000000000000000
@@ -332,6 +352,7 @@ AudioMixerController:
     - 35826ab3546206847800509302ca6140
     - 47c018c182a5cd24a99b44c22ee412e0
     - 3291a067a75716f4ba96fcd05f4b518b
+    - 3f05ac82f5fe9764b97474269f614dd6
     name: View
   m_CurrentViewIndex: 0
   m_TargetSnapshot: {fileID: 24500006}
@@ -381,6 +402,8 @@ AudioMixerSnapshotController:
   m_AudioMixer: {fileID: 24100000}
   m_SnapshotID: 5fbadf34a4a307143b28f23cfae02b9e
   m_FloatValues:
+    d4d87ed03aba51445b334d17cc890f8e: -8.841784
+    381abee04cd3a444fbe000dbd133cbc4: -0.39762527
     d7b1b981bec2e714786a4d2b45cc2c0e: -0.1
     cde0601284aad6245b9dc524812a4ca8: -11.944499
     21752413ee634cf40bd71221d9f8b424: 0.75
@@ -391,7 +414,7 @@ AudioMixerSnapshotController:
     114c2f7881171a548b7f837d2385216e: 0.7
     6582fcad5d14a11498e190ab18a24beb: 1.6660378
     50058baeb1d5ba1498f338c89369b335: 6.4
-    0bc1f33fc0e01a241b952169b9df4b64: -10.867776
+    0bc1f33fc0e01a241b952169b9df4b64: -1.2918884
   m_TransitionOverrides: {}
 --- !u!245 &474556014126493958
 AudioMixerSnapshotController:
@@ -632,3 +655,17 @@ AudioMixerGroupController:
   m_Mute: 0
   m_Solo: 0
   m_BypassEffects: 0
+--- !u!244 &9163434794408039256
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 0bbfa2f3fe5f7274fa1da40415c2b5ae
+  m_EffectName: Attenuation
+  m_MixLevel: 9c165caf3af614a4db7326ae6cc423f3
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0

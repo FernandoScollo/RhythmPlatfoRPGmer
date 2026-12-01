@@ -13,6 +13,7 @@ public class PlayerSFXManager : MonoBehaviour
     [SerializeField] private AudioMixerGroup outputGroup;
     [SerializeField, Range(0f, 1f)] private float normalVolume = 1f;
     [SerializeField, Range(0f, 1f)] private float surfaceVolume = 1f;
+    [SerializeField] private Vector2 footstepPitch = new Vector2(0.95f, 1.05f);
 
     [SerializeField] private AudioSource normalSource;
     [SerializeField] private AudioSource surfaceSource;
@@ -91,6 +92,7 @@ public class PlayerSFXManager : MonoBehaviour
         if (clip == null) return;
         source.outputAudioMixerGroup = outputGroup;
         source.volume = volume;
+        source.pitch = Random.Range(Mathf.Min(footstepPitch.x, footstepPitch.y), Mathf.Max(footstepPitch.x, footstepPitch.y));
         source.clip = clip;
         source.Play();
     }

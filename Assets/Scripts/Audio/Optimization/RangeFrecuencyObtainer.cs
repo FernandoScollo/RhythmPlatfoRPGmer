@@ -23,6 +23,7 @@ public class RangeFrecuencyObtainer : MonoBehaviour
     // Rhythm Platformer
     public float totalFqValues;
     public float threshold = 2f;
+    public bool DetectionEnabled { get; set; } = true;
 
     private void Start()
     {
@@ -288,6 +289,7 @@ public class RangeFrecuencyObtainer : MonoBehaviour
 
     public bool SoundON()
     {
+        if (!DetectionEnabled || !isActiveAndEnabled) return false;
         if (totalFqValues > threshold)
             return true;
         else

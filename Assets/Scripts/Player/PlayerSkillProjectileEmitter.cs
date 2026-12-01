@@ -12,7 +12,7 @@ public class PlayerSkillProjectileEmitter : MonoBehaviour
     [SerializeField, Min(0.01f)] private float radius = 0.15f;
     [SerializeField, Min(0f)] private float muzzleGap = 0.05f;
     [SerializeField] private LayerMask obstacleLayers = 1984;
-    [SerializeField] private LayerMask targetLayers = 16384; // BossBody; add enemy hurtbox layers here.
+    [SerializeField] private LayerMask targetLayers = 20480; // BossBody and Enemy.
     [SerializeField] private Sprite sprite;
     [SerializeField] private Material material;
     [SerializeField] private Color color = new Color(1f, 0.85f, 0.25f, 1f);

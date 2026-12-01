@@ -50,7 +50,7 @@ MonoBehaviour:
     m_Bits: 1984
   targetLayers:
     serializedVersion: 2
-    m_Bits: 16384
+    m_Bits: 20480
   sprite: {fileID: -326903309, guid: e8d4165fa33214648aeb1c63067a9b2c, type: 3}
   material: {fileID: 2100000, guid: 14c0a99bb1ad42d5ac4e3714a6494269, type: 2}
   color: {r: 1, g: 0.85, b: 0.25, a: 1}
@@ -296,10 +296,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   normalFootsteps:
-  - {fileID: 8300000, guid: cef50d99437bfa14ca9acc3e19e908ad, type: 3}
-  - {fileID: 8300000, guid: 9ce1734af41b1b0468a34af3b1eb4c44, type: 3}
-  - {fileID: 8300000, guid: 0ba6bbdc2c512104ab63cd725b137342, type: 3}
-  - {fileID: 8300000, guid: 48db501e73fd2c041aa14c24fd0b9318, type: 3}
+  - {fileID: 8300000, guid: c37aa3e7abd0cd348b7747b617240151, type: 3}
+  - {fileID: 8300000, guid: c6710ff56910e0f4d9651f3f0b149f3f, type: 3}
+  - {fileID: 8300000, guid: 54ac8e23e7d40574abcafebde1aadebe, type: 3}
+  - {fileID: 8300000, guid: 7b7d223514f582c4ab0b184285cc7baf, type: 3}
+  - {fileID: 8300000, guid: 90f627b2e2fa3c14bb3376a798dfd07e, type: 3}
+  - {fileID: 8300000, guid: 2b74423934b308342b41689b1ff97472, type: 3}
+  - {fileID: 8300000, guid: 1d359819fd6b824439abeb4a0a589c45, type: 3}
+  - {fileID: 8300000, guid: 538c306cccc5d6c47888b3d983de2326, type: 3}
   woodFootsteps:
   - {fileID: 8300000, guid: d143c6e3e072d514191cbf565b15a970, type: 3}
   - {fileID: 8300000, guid: 87380dfc7f0d068489a266d12e27fffd, type: 3}

@@ -1,0 +1,10 @@
+<Project>
+  <Import Project="Validation.targets" />
+  <ItemGroup>
+    <Compile Remove="$(MSBuildProjectDirectory)\Assets\Scripts\Enemies\MLRhythmAttackGate.cs;Assets\Scripts\Enemies\MLRhythmAttackGate.cs;$(MSBuildProjectDirectory)\Assets\Scripts\Enemies\MLEnemyMeleeAttack.cs;Assets\Scripts\Enemies\MLEnemyMeleeAttack.cs" />
+    <Compile Include="$(MSBuildProjectDirectory)\Assets\Scripts\Enemies\MLRhythmAttackGate.cs" />
+    <Compile Include="$(MSBuildProjectDirectory)\Assets\Scripts\Enemies\MLEnemyMeleeAttack.cs" />
+    <Compile Remove="$(MSBuildProjectDirectory)\Assets\Editor\MLRhythmAttackGateEditor.cs;Assets\Editor\MLRhythmAttackGateEditor.cs" />
+    <Compile Include="$(MSBuildProjectDirectory)\Assets\Editor\MLRhythmAttackGateEditor.cs" />
+  </ItemGroup>
+</Project>

@@ -22,9 +22,16 @@ public class AudioSourceController : MonoBehaviour
     }
     public IEnumerator PlayMusicSources()
     {
+        double start = AudioSettings.dspTime + 0.2;
         for (int i=0; i< sourceMusic.Length; i++)
         {
-            sourceMusic[i].Play();
+            if (sourceMusic[i] == null || sourceMusic[i].clip == null) continue;
+            sourceMusic[i].Stop();
+            sourceMusic[i].playOnAwake = false;
+            sourceMusic[i].pitch = 1f;
+            sourceMusic[i].loop = true;
+            sourceMusic[i].timeSamples = 0;
+            sourceMusic[i].PlayScheduled(start);
         }
         yield return null;
     }
@@ -36,6 +43,6 @@ public class AudioSourceController : MonoBehaviour
     void MuteSelectedChannels(string channelToMute)
     {
         float startVolume = Mathf.Log10(0.0001f) * 20;
-        mixer.SetFloat(channelToMute, startVolume);
+        if (mixer != null && !string.IsNullOrEmpty(channelToMute)) mixer.SetFloat(channelToMute, startVolume);
     }
 }

@@ -21,6 +21,8 @@ public class MLHealth : MonoBehaviour
     public UnityEvent<float> OnInvulnerabilityStarted = new UnityEvent<float>();
     public UnityEvent OnInvulnerabilityEnded = new UnityEvent();
     public UnityEvent OnDied = new UnityEvent();
+    // Presentation runs before death listeners can disable this actor.
+    public UnityEvent OnDying = new UnityEvent();
     public UnityEvent OnRevived = new UnityEvent();
 
     public float CurrentHealth => currentHealth;
@@ -44,8 +46,7 @@ public class MLHealth : MonoBehaviour
     {
         OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
 
-        if (IsDead)
-            OnDied?.Invoke();
+        if (IsDead) { OnDying?.Invoke(); OnDied?.Invoke(); }
     }
 
     public bool TakeDamage(float damage)
@@ -123,6 +124,7 @@ public class MLHealth : MonoBehaviour
     {
         StopInvulnerability();
         IsDead = true;
+        OnDying?.Invoke();
         OnDied?.Invoke();
     }
 
